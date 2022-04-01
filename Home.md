@@ -1,2 +1,1 @@
-Welcome to the ivancenko1 wiki!
-https://github.com/Ivancenko3261/ivancenko1.git
+[opera_autoupdate.log](https://github.com/Ivancenko3261/ivancenko1/files/8394463/opera_autoupdate.log)
